@@ -12,9 +12,9 @@
     <!-- Main launch options -->
     <string name="material3">Material3</string>
     <string name="material3_description">Launch the Android Auto settings,\nwith the hidden/experimental Material3 style!\nRequires root to access!</string>
-    <string name="classic">Classic</string>
-    <string name="classic_no_root">Classic (No root)</string>
-    <string name="classic_description">Launch the Android Auto settings,\nwith the classic/stable style!</string>
+    <string name="settings">Settings</string>
+    <string name="settings_no_root">Settings (No root)</string>
+    <string name="settings_description">Launch the Android Auto settings,\nwith their default style\n(Material3 on recent Android Auto versions)!</string>
 
     <!-- Debug launch options -->
     <string name="debug">Debug</string>
@@ -22,7 +22,6 @@
 
     <string name="developer_settings">Developer Settings</string>
     <string name="engineer_settings">Engineer Settings</string>
-    <string name="interactive_troubleshooter">Interactive Troubleshooter</string>
     <string name="troubleshooter">Troubleshooter</string>
     <string name="app_quality_tester">App Quality Tester</string>
     <string name="feedback_reports">Feedback Reports</string>
@@ -37,5 +36,9 @@
     <string name="default_option_toggle">Set the next used launch option as default</string>
 
     <!-- Footer -->
+    <string name="error_root_denied">Root access denied, grant it to XLauncher Unlocked in Magisk => Superuser</string>
+    <string name="error_launch_failed">Could not launch %1$s, see logcat for details</string>
+    <string name="error_settings_not_found">Android Auto settings not found, is Android Auto installed?</string>
+
     <string name="footer">Made with ❤️ for Modding and 🖕 for Google by Rikj000</string>
 </resources>

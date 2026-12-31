@@ -36,7 +36,7 @@ Custom Android Auto launcher, unleash your AA app, unlock more features!
 | Name | Description | Root required | Xposed required |
 | :--- | ----------- | :-----------: | :-------------: |
 | Default | Set the next used launch option as default | ❌ | ❌ |
-| Classic | Launch the Android Auto settings, with the classic/stable style | ❌ | ❌ |
+| Settings | Launch the Android Auto settings, with their default style (Material3 on recent Android Auto versions) | ❌ | ❌ |
 | Material3 | Launch the Android Auto settings, with the hidden/experimental Material3 style | ✔️ | ❌ |
 | Debug | Launch various hidden Android Auto debug screens | ✔️ | ❌ |
 | Xposed Module | Unlock more 3th party Android Auto apps! *(e.g. Fermata, OsmAnd, S2A, ...)* | ✔️ | ✔️ |
@@ -49,7 +49,7 @@ Custom Android Auto launcher, unleash your AA app, unlock more features!
 XLauncher Unlocked is a separate app, to unlock more features in your Android Auto app.
 
 It can launch existing / hidden Android Auto screens with root / ADB commands.   
-Classic can be launched without root.
+Settings can be launched without root.
 
 If using the Xposed module,   
 then it will also hook into an existing Android Auto function,   
@@ -70,7 +70,7 @@ automatically launch the "launch option" behind the button you click after check
 After a default "launch option" is configured, the next times you open XLauncher Unlocked,   
 it will automatically open that "launch option" for you.
 
-This works for every "launch option" (Classic, Material3, Debug options),   
+This works for every "launch option" (Settings, Material3, Debug options),   
 and can easily be re-configured by selecting another "launch option" with the check-mark still configured.
 
 Clearing/resetting the usage of the default "launch option" is as easy as un-checking the check-mark

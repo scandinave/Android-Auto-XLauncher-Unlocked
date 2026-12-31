@@ -42,18 +42,18 @@
                 android:layout_marginBottom="5sp"/>
 
             <TextView
-                android:id="@+id/textview_classic_title"
+                android:id="@+id/textview_settings_title"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/classic_no_root"
+                android:text="@string/settings_no_root"
                 android:textSize="18sp"
                 android:layout_marginBottom="5sp" />
 
             <TextView
-                android:id="@+id/textview_classic_description"
+                android:id="@+id/textview_settings_description"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/classic_description" />
+                android:text="@string/settings_description" />
         </LinearLayout>
 
         <!-- Settings Launcher Options -->
@@ -76,10 +76,10 @@
                 android:layout_marginHorizontal="10dp"
                 tools:ignore="ButtonStyle" />
             <Button
-                android:id="@+id/button_classic"
+                android:id="@+id/button_settings"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/classic"
+                android:text="@string/settings"
                 android:layout_marginHorizontal="10dp"
                 tools:ignore="ButtonStyle" />
         </LinearLayout>
@@ -142,19 +142,6 @@
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toBottomOf="@id/linear_layout_debug_instructions" >
 
-                    <Button
-                        android:id="@+id/button_interactive_troubleshooter"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="@string/interactive_troubleshooter"
-                        android:layout_gravity="center_vertical|center_horizontal"
-                        android:layout_marginHorizontal="5dp"
-                        tools:ignore="ButtonStyle"
-                        android:textSize="11sp" />
-                    <View
-                        android:layout_width="0dp"
-                        android:layout_height="0dp"
-                        android:layout_weight="1" />
                     <Button
                         android:id="@+id/button_troubleshooter"
                         android:layout_width="wrap_content"
