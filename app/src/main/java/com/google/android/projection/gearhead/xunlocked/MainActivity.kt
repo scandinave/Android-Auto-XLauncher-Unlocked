@@ -54,7 +54,7 @@ class MainActivity : AppCompatActivity() {
             R.id.action_updates -> browserIntent.data = Uri.parse("$repoUrl/releases")
             R.id.action_magisk ->
                 browserIntent.data = Uri.parse("https://topjohnwu.github.io/Magisk/")
-            R.id.action_lsposed -> browserIntent.data = Uri.parse("https://lsposed.org/")
+            R.id.action_lsposed -> browserIntent.data = Uri.parse("https://github.com/JingMatrix/Vector")
         }
 
         startActivity(browserIntent)

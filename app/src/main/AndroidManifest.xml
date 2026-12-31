@@ -27,7 +27,7 @@
             android:value="true" />
         <meta-data
             android:name="xposeddescription"
-            android:value="Unlock more 3th party Android Auto apps! Module by Rikj000" />
+            android:value="Unlock more 3rd party Android Auto apps! Module by Rikj000, updated for Android 16" />
         <meta-data
             android:name="xposedminversion"
             android:value="54" />
